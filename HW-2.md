@@ -48,7 +48,7 @@ To add your link you will do the following;
 - Click the ‘edit’ button.
 - Under the “## Student Submissions” section, add your name and a link to your readme page. (i.e. “`- Michael Musick [markdown readme](https://github.com/michaelmusick/120-work/tree/master/hw-2)`”
 
-When you have finished this, you should also send me a link to your readme.md file via the moodle hw-2 assignment submission. I will check that the link exists and works from both your moodle submission and the course wiki page for hw-2.
+<!-- When you have finished this, you should also send me a link to your readme.md file via the moodle hw-2 assignment submission. I will check that the link exists and works from both your moodle submission and the course wiki page for hw-2. -->
 
 # SUBMISSIONS
 Please include your submissions here.
