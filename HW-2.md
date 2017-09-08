@@ -36,15 +36,9 @@ When you are finished with your write up and moving the file, you should ‘stag
 
 After pushing the commits, navigate to your repo on GitHub.com in your browser. You should see the new directory in the file list.
 
-![New Repo Dir Example](../imgs/newRepoDir.png)
-
 Click on the new directory (`/hw-2`) to see its contents. You should see the readme file and the image file. Additionally, below the file list, you should see the contents of the `readme.md` file rendered and presented.
 
-![Example of HW 2 on GitHub](../imgs/exampleHW2.png)
-
 In your browser, select and copy the entire URL for this page from the URL/Search field box.
-
-![URL Field Box](../imgs/browserURLSelect.png)
 
 To add your link you will do the following;
 
