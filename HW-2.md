@@ -62,3 +62,4 @@ Please include your submissions here.
 - Toby Long [markdown readme](https://github.com/StuffnThingz/120-work/tree/master/hw-2)
 - Benjamin Agosto [markdown readme](https://github.com/Benji0130/120-Work/tree/master/hw-2)
 - William Wohlman [markdown readme](https://github.com/william-wohlman/120-work/tree/master/hw-2)
+- Dominik Stallings [markdown readme](https://github.com/dominikstallings/120-work/tree/master/hw-2)
