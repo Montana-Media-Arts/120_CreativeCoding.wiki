@@ -50,7 +50,7 @@ To add your link you will do the following;
 
 <!-- When you have finished this, you should also send me a link to your readme.md file via the moodle hw-2 assignment submission. I will check that the link exists and works from both your moodle submission and the course wiki page for hw-2. -->
 
-# SUBMISSIONS
+## SUBMISSIONS
 Please include your submissions here.
 
 - Michael Musick [markdown readme](https://github.com/michaelmusick/191-work/tree/master/HW-2)
@@ -61,3 +61,4 @@ Please include your submissions here.
 - Jack Lawless [markdown readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-2)
 - Toby Long [markdown readme](https://github.com/StuffnThingz/120-work/tree/master/hw-2)
 - Benjamin Agosto [markdown readme](https://github.com/Benji0130/120-Work/tree/master/hw-2)
+- William Wohlman [markdown readme](https://github.com/william-wohlman/120-work/tree/master/hw-2)
