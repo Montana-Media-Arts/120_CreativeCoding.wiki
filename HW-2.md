@@ -152,3 +152,4 @@ Lists are simply line items prepended with dashes to create an unordered list, o
 - Leah Becker [markdown readme](https://github.com/lbecker137/120-work/blob/master/hw-2/read-me.md)
 - Jerri Royland [markdown readme](https://github.com/JerriFaye/120-work/tree/master/hw-2)
 - Trason Provence [markdown readme](https://github.com/trason-provence/120-Work/tree/master/hw-2)
+- Dominic Rosatti [markdown readme](https://github.com/DomTSVG/120-work/blob/master/hw-2/readme.md)
