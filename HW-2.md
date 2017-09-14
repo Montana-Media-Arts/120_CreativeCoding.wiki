@@ -79,7 +79,7 @@ Please include your submissions here.
 - Trason Provence [markdown readme](https://github.com/trason-provence/120-Work/tree/master/hw-2)
 - Dominic Rosatti [markdown readme](https://github.com/DomTSVG/120-work/blob/master/hw-2/readme.md)
 
-## *Dominic Rosatti here. It would seem someone messed up their posting, and below is the screwed up post and code. I moved it down below the actual submissions. I'm not sure what else to do with it, so I thought I'd separate it from the rest of the post so that it doesn't confuse anyone. Please feel free to remove this if and when you have the chance, thanks!
+#### *Dominic Rosatti here. It would seem someone messed up their posting, and below is the screwed up post and code. I moved it down below the actual submissions. I'm not sure what else to do with it, so I thought I'd separate it from the rest of the post so that it doesn't confuse anyone. Please feel free to remove this if and when you have the chance, thanks!*
 
 Thomas Clark 'MART120 Michael Musick 51'
 #INTRODUCTION: I found this homework to be very hard as I am still studying everything and trying to keep up with the flow. I worked my way through it by constant research into Atom, Powershell, GitHub and git.
