@@ -68,3 +68,4 @@ Please include your submissions here.
 - Michael Johnson [markdown readme](https://github.com/mjohnson92/120-work/tree/master/hw-2)
 - Daniel Cook [markdown readme](https://github.com/danandcook/120-work/tree/master/hw-2
 - Madison Flaget [markdown readme](https://github.com/madisonflaget/120-work/tree/master/hw-2)
+- Kaitlin Clifford [markdown readme](https://github.com/kaitlinclifford/120-work/tree/master/hw-2)
