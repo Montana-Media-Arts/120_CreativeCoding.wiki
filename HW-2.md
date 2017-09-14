@@ -82,6 +82,7 @@ Please include your submissions here.
 - Cory Paringer [markdown readme](https://github.com/corypari/120-work/blob/master/hw-2/readme.md)
 - Galen Koon [markdown readme](https://github.com/galen-koon/120-Work/tree/master/HW%202)
 - Rachel Bietry [markdown readme](https://github.com/rbietry/120-work/tree/master/hw-2)
+- Manuela Cardenas de la Miyar [markdown readme](https://github.com/DMecam/120-work/tree/master/hw-2)
 
 #### *Dominic Rosatti here. It would seem someone messed up their posting, and below is the screwed up post and code. I moved it down below the actual submissions. I'm not sure what else to do with it, so I thought I'd separate it from the rest of the post so that it doesn't confuse anyone. Please feel free to remove this if and when you have the chance, thanks!*
 
