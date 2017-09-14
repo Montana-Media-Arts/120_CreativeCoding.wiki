@@ -71,3 +71,4 @@ Please include your submissions here.
 - Kaitlin Clifford [markdown readme](https://github.com/kaitlinclifford/120-work/tree/master/hw-2)
 - Shelby Swanson [markdown readme](https://github.com/shelbsjean/120-works/tree/master/HW2)
 - Gabe Kuntz [markdown readme](https://github.com/Kuntz30/120-work/tree/master)
+- Leah Becker [markdown readme](https://github.com/lbecker137/120-work/blob/master/hw-2/read-me.md)
