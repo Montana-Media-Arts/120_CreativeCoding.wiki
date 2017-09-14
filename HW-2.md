@@ -70,3 +70,4 @@ Please include your submissions here.
 - Madison Flaget [markdown readme](https://github.com/madisonflaget/120-work/tree/master/hw-2)
 - Kaitlin Clifford [markdown readme](https://github.com/kaitlinclifford/120-work/tree/master/hw-2)
 - Shelby Swanson [markdown readme](https://github.com/shelbsjean/120-works/tree/master/HW2)
+- Gabe Kuntz [markdown readme](https://github.com/Kuntz30/120-work/tree/master)
