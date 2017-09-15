@@ -56,7 +56,7 @@ Please include your submissions here.
 ## HTML inside Markdown
 
 
-- Michael Musick [markdown readme](https://github.com/michaelmusick/191-work/tree/master/HW-2)
+- Michael Musick [markdown readme](https://github.com/michaelmusick/120-work-demo1/tree/master/hw-2)
 - Eric Wilsey [markdown readme](https://github.com/ewilsey/120-work/blob/master/hw-2/readme.md)
 - Jon Swallow [markdown readme](https://github.com/JonSwallow/120-work/blob/master/hw-2/readme.md)
 - Jacob Williams [markdown readme](https://github.com/JakeTheFlare/120-work/tree/master/hw-2)
@@ -83,4 +83,3 @@ Please include your submissions here.
 - Galen Koon [markdown readme](https://github.com/galen-koon/120-Work/tree/master/HW%202)
 - Rachel Bietry [markdown readme](https://github.com/rbietry/120-work/tree/master/hw-2)
 - Manuela Cardenas de la Miyar [markdown readme](https://github.com/DMecam/120-work/tree/master/hw-2)
-
