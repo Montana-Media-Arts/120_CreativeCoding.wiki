@@ -84,3 +84,4 @@ Please include your submissions here.
 - Rachel Bietry [markdown readme](https://github.com/rbietry/120-work/tree/master/hw-2)
 - Manuela Cardenas de la Miyar [markdown readme](https://github.com/DMecam/120-work/tree/master/hw-2)
 - Allen Harguess [markdown readme](https://github.com/allenharguess701/120-work/tree/master/hw-2)
+- Levi Goddard [markdown readme](https://github.com/levigoddard/120-work/tree/master/hw-2)
