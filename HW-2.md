@@ -86,3 +86,4 @@ Please include your submissions here.
 - Allen Harguess [markdown readme](https://github.com/allenharguess701/120-work/tree/master/hw-2)
 - Levi Goddard [markdown readme](https://github.com/levigoddard/120-work/tree/master/hw-2)
 - Katy Spence [markdown readme](https://github.com/katyspence/120-work/tree/master/hw-2)
+- Jack Stob [markdown readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/hw-2/readme.md)
