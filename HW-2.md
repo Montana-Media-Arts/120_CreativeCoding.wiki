@@ -90,4 +90,4 @@ Please include your submissions here.
 - Hannah Wheeler [markdown readme](https://github.com/hlorraine/120-work/tree/master/hw-2)
 - Breyer Hill [markdown readme](https://github.com/breyerhill/120-work/blob/master/readme.md)
 - Hans Sommerhoff [markdown readme](https://github.com/HansOlo43/120-work/tree/master/hw-2)
-- Meghan Goodpasture [markdown readme]https://github.com/MeghanGp/340-work/tree/master/hw-2
+- Meghan Goodpasture [markdown readme] (https://github.com/MeghanGp/340-work/tree/master/hw-2)
