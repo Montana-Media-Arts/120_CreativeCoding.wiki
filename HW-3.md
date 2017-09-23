@@ -1,0 +1,20 @@
+# HW 3 | "Hello World!"
+
+This week, you should follow along with the course website content to create a "Hello World!" sketch in p5. This should then be setup to be hosted live, via GitHub Pages. Finally, as with every week, you should create a readme document, in your `hw-3/` directory that discusses your experiences this week. Instructions for this weeks homework can be found on;
+
+1. [Homework, Part 1 - "Hello World!"](https://montana-media-arts.github.io/creative-coding-1/modules/week-3/hw-part-1/)
+2. [Homework, Part 2 - Going Live](https://montana-media-arts.github.io/creative-coding-1/modules/week-3/hw-part-2/)
+3. [Homework, Part 3 - Submission](https://montana-media-arts.github.io/creative-coding-1/modules/week-3/hw-part-3/)
+
+<br />
+
+After completing your homework, you will upload your links, as described in ["Homework, Part 3 - Submission"](https://montana-media-arts.github.io/creative-coding-1/modules/week-3/hw-part-3/) below on this page.
+
+
+# Submissions
+
+_NOTE: Please remember to include your section number after your name with your submission. You should also include links for your hw-3 repo directory and the live "Hello World!" sketch._
+
+- Michael Musick, 50 - [hw-3 readme](https://github.com/michaelmusick/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://michaelmusick.github.io/120-work/hw-3/)
+<!-- The above is provided as an example of how to include your links. Please feel free to copy that line, and replace its contents with appropriate information for your submission. -->
+- 
