@@ -17,4 +17,4 @@ _NOTE: Please remember to include your section number after your name with your 
 
 - Michael Musick, 50 - [hw-3 readme](https://github.com/michaelmusick/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://michaelmusick.github.io/120-work/hw-3/)
 <!-- The above is provided as an example of how to include your links. Please feel free to copy that line, and replace its contents with appropriate information for your submission. -->
-- Jon Swallow, 51 [hw-3 readne](https://github.com/JonSwallow/120-work/tree/master/hw-3) -[Live "Hello World!" Sketch](https://jonswallow.github.io/120-work/hw-3/)
+- Jon Swallow, 51 [hw-3 readme](https://github.com/JonSwallow/120-work/tree/master/hw-3) -[Live "Hello World!" Sketch](https://jonswallow.github.io/120-work/hw-3/)
