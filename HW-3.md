@@ -20,3 +20,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Jon Swallow, 51 [hw-3 readme](https://github.com/JonSwallow/120-work/tree/master/hw-3) -[Live "Hello World!" Sketch](https://jonswallow.github.io/120-work/hw-3/)
 - Katy Spence, 50 [hw-3 readme](https://github.com/katyspence/120-work/tree/master/hw-3) -[Live "Hello World!" Sketch](https://katyspence.github.io/120-work/hw-3/)
 - Rachel Holton, 51 - [hw-3 readme](https://github.com/rachel-holton-burnett/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://rachel-holton-burnett.github.io/120-work/hw-3/)
+- Galen Koon, 50 [hw-3 readme](https://github.com/galen-koon/120-Work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://galen-koon.github.io/120-Work/hw-3/)
