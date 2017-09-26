@@ -19,3 +19,4 @@ _NOTE: Please remember to include your section number after your name with your 
 <!-- The above is provided as an example of how to include your links. Please feel free to copy that line, and replace its contents with appropriate information for your submission. -->
 - Jon Swallow, 51 [hw-3 readme](https://github.com/JonSwallow/120-work/tree/master/hw-3) -[Live "Hello World!" Sketch](https://jonswallow.github.io/120-work/hw-3/)
 - Katy Spence, 50 [hw-3 readme](https://github.com/katyspence/120-work/tree/master/hw-3) -[Live "Hello World!" Sketch](https://katyspence.github.io/120-work/hw-3/)
+- Rachel Holton, 50 - [hw-3 readme](https://github.com/rachel-holton-burnett/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://rachel-holton-burnett.github.io/120-work/hw-3/)
