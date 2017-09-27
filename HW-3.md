@@ -29,4 +29,5 @@ _NOTE: Please remember to include your section number after your name with your 
 -Rachel Agosto, 50 - [hw-3 readme](https://github.com/rachelagosto/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://rachelagosto.github.io/120-work/hw-3/week-3/01_hello-world/)
 - Marc Lenahan, 50 - [hw-3 readme](https://github.com/MarcLenahan/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://marclenahan.github.io/120-work/hw-3/)
 - Tobin Long, 50 - [hw-3 readme](https://github.com/StuffnThingz/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://stuffnthingz.github.io/120-work/hw-3/)
-- Hans Sommerhoff, 50 - [hw-3 readme](https://github.com/HansOlo43/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://hansolo43.github.io/120-work/hw-3/)- Mike Stevens, 51 - [hw-3 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://mikestevens1161.github.io/120-work/hw-3/)
+- Hans Sommerhoff, 50 - [hw-3 readme](https://github.com/HansOlo43/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://hansolo43.github.io/120-work/hw-3/)
+- Mike Stevens, 51 - [hw-3 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://mikestevens1161.github.io/120-work/hw-3/)
