@@ -26,4 +26,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - William Wohlman, 50 [HW-3](https://github.com/william-wohlman/120-work/tree/master/hw-3) - [Live "Hello World!"](https://william-wohlman.github.io/120-work/hw-3/)
 - Jackelyn Stob, 51 [hw-3 readme](https://github.com/jackelynstob/CreativeCoding1/tree/master/hw-3/hw-3) - [ Live "Hello World!" Sketch](https://jackelynstob.github.io/CreativeCoding1/hw-3/hw-3/)
 
--Rachel Agosto, 50 - [hw-3 readme](https://github.com/rachelagosto/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://rachelagosto.github.io/120-work/hw-3/)
+-Rachel Agosto, 50 - [hw-3 readme](https://github.com/rachelagosto/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://rachelagosto.github.io/120-work/hw-3/week-3/01_hello-world/)
