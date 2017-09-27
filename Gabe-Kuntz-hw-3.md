@@ -35,4 +35,4 @@ _NOTE: Please remember to include your section number after your name with your 
 Hello World!"](https://tclark1178.github.io/120-work/HW-3/)
 - Carrie Cloninger, 51 [hw-3 readme](https://github.com/cloninger-carrie/CLONINGER_MART120/tree/master/hw-3/hw-3) - [Live "Hello World!" Sketch](https://cloninger-carrie.github.io/CLONINGER_MART120/hw-3/hw-3/)
 - Tyler Markle, 50 - [hw-3 readme](https://github.com/TylerTheCreat0r/Creative-Coding/tree/master/hw-3) - [Live "Hello World!" Sketch](https://tylerthecreat0r.github.io/Creative-Coding/hw-3/)
-- Gabe Kuntz, 50 - [hw-3 read me](https://github.com/Kuntz30/120-work/tree/master/hw-3) - [Live "Hello World! "Sketch"] (https://kuntz30.github.io/120-work/hw-3/)
+- Gabe Kuntz, 50 - [hw-3 read me](https://github.com/Kuntz30/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch] (https://kuntz30.github.io/120-work/hw-3/)
