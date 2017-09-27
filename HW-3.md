@@ -31,3 +31,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Tobin Long, 50 - [hw-3 readme](https://github.com/StuffnThingz/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://stuffnthingz.github.io/120-work/hw-3/)
 - Hans Sommerhoff, 50 - [hw-3 readme](https://github.com/HansOlo43/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://hansolo43.github.io/120-work/hw-3/)
 - Mike Stevens, 51 - [hw-3 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://mikestevens1161.github.io/120-work/hw-3/)
+- Thomas Clark, 50 - [hw-3 readme](https://github.com/tclark1178/120-work/tree/master/HW-3) - [Live 
+Hello World!"](https://tclark1178.github.io/120-work/HW-3/)
