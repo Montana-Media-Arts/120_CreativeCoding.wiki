@@ -23,3 +23,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Galen Koon, 50 [hw-3 readme](https://github.com/galen-koon/120-Work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://galen-koon.github.io/120-Work/hw-3/)
 - Jack Lawless, 51 [hw-3 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://lawlessofcourse.github.io/120-work/hw-3/)
 - Dominik Stallings, 50 [hw-3 readme](https://github.com/dominikstallings/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://dominikstallings.github.io/120-work/hw-3/)
+- William Wohlman, 50 [HW-3](https://github.com/william-wohlman/120-work/tree/master/hw-3) - [Live "Hell World!](https://william-wohlman.github.io/120-work/hw-3/)
