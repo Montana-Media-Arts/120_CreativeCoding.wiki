@@ -1,0 +1,19 @@
+# HW 4 | Portraits of yourself or a monster
+
+This week, you should follow along with the course website content to create a portrait of either yourself or a monster. Just like last week, you should create this project in a new directory labeled, `hw-4/`, which we will host live, via GitHub Pages. Finally, as with every week, you should create a readme document, in your `hw-4/` directory that discusses your experiences this week. Instructions for this weeks homework can be found on;
+
+1. [Homework - Week 4](https://montana-media-arts.github.io/creative-coding-1/modules/week-4/homework/)
+
+<br />
+
+After completing your homework, you will upload your links, as you did last week. (For a reminder read,  ["Homework, Part 3 - Submission", from Week 3](https://montana-media-arts.github.io/creative-coding-1/modules/week-3/hw-part-3/)).
+
+
+# Submissions
+
+_NOTE: Please remember to include your section number after your name with your submission. You should also include links for your hw-4/ repo directory and the live "Portrait" sketch._
+
+- Michael Musick, 50 - [hw-3 readme](https://github.com/michaelmusick/120-work/tree/master/HW-4) - [Live "Portrait" Sketch](https://michaelmusick.github.io/120-work/HW-4/)
+<!-- The above is provided as an example of how to include your links. Please feel free to copy that line, and replace its contents with appropriate information for your submission. -->
+
+- 
