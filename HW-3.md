@@ -51,4 +51,4 @@ Hello World!"](https://tclark1178.github.io/120-work/HW-3/)
 - Dominic Rosatti, 51 - [Readme for hw-3](https://github.com/DomTSVG/120-work/blob/master/hw-3/readme.md) - [The live "Hello World!" sketch](https://domtsvg.github.io/120-work/hw-3/) 
 - Benjamin Agosto, 51 - [hw-3 readme](https://github.com/Benji0130/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://benji0130.github.io/120-work/hw-3/)
 - Trason Provence, 51 - [hw-3 readme](https://github.com/trason-provence/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://trason-provence.github.io/120-work/hw-3/)
-
+- Levi Goddard, 50 - [hw-3 readme](https://github.com/levigoddard/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://levigoddard.github.io/120-work/hw-3/)
