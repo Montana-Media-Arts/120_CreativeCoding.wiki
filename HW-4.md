@@ -16,4 +16,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Michael Musick, 50 - [hw-3 readme](https://github.com/michaelmusick/120-work/tree/master/HW-4) - [Live "Portrait" Sketch](https://michaelmusick.github.io/120-work/HW-4/)
 <!-- The above is provided as an example of how to include your links. Please feel free to copy that line, and replace its contents with appropriate information for your submission. -->
 
-- Katy Spence, 50 - [Katy Self-Portrait](https://katyspence.github.io/120-work/hw-4/)
+- Katy Spence, 50 - [hw-4 readme](https://github.com/katyspence/120-work/tree/master/hw-4/) - [Live Katy Self-Portrait](https://katyspence.github.io/120-work/hw-4/)
