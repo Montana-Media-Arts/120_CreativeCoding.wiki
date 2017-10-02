@@ -17,3 +17,5 @@ _NOTE: Please remember to include your section number after your name with your 
 <!-- The above is provided as an example of how to include your links. Please feel free to copy that line, and replace its contents with appropriate information for your submission. -->
 
 - Katy Spence, 50 - [hw-4 readme](https://github.com/katyspence/120-work/tree/master/hw-4/) - [Live Katy Self-Portrait](https://katyspence.github.io/120-work/hw-4/)
+
+-Jacob Williams, 50 - [hw-4 readme](https://github.com/jaketheflare/120-work/tree/master/hw-4/) - [Live Monster Portrait](https://jaketheflare.github.io/120-work/hw-4/)
