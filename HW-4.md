@@ -21,3 +21,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Jacob Williams, 50 - [hw-4 readme](https://github.com/jaketheflare/120-work/tree/master/hw-4/) - [Live Monster Portrait](https://jaketheflare.github.io/120-work/hw-4/)
 
 - Michael Johnson, 50 - [hw-4 readme](https://github.com/mjohnson92/120-work/tree/master/hw-4) - [Live Self Portrait](https://mjohnson92.github.io/120-work/hw-4/)
+
+- Jon Swallow, 51 -[hw-4 readme](https://github.com/JonSwallow/120-work/tree/master/hw-4) - [Live Self Portrait](https://jonswallow.github.io/120-work/hw-4/)
