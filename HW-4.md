@@ -31,3 +31,6 @@ _NOTE: Please remember to include your section number after your name with your 
 - Tobin Long, 50 -[hw-4 readme](https://github.com/StuffnThingz/120-work/tree/master/hw-4) - [Live Portrait](https://stuffnthingz.github.io/120-work/hw-4/)
 
 - Trason Provence, 51 -[hw-4 readme](https://github.com/trason-provence/120-work/tree/master/hw-4) - [Live Monster Portrait](https://trason-provence.github.io/120-work/hw-4/)
+
+- Levi Goddard, 51 -[hw-4 readme](https://github.com/levigoddard/120-work/tree/master/hw-4) - [Live Self Portrait](file:///C:/Users/packl/Desktop/120-work/hw-4/)
+
