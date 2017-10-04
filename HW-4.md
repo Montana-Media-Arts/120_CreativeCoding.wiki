@@ -28,4 +28,4 @@ _NOTE: Please remember to include your section number after your name with your 
 
 - Hans Sommerhoff, 50 -[hw-4 readme](https://github.com/HansOlo43/120-work/tree/master/hw-4) - [Live Monster Portrait](https://hansolo43.github.io/120-work/hw-4/)
 
--- Tobin Long, 50 -[hw-4 readme](https://github.com/StuffnThingz/120-work/tree/master/hw-4) - [Live Portrait](https://stuffnthingz.github.io/120-work/hw-4/)
+- Tobin Long, 50 -[hw-4 readme](https://github.com/StuffnThingz/120-work/tree/master/hw-4) - [Live Portrait](https://stuffnthingz.github.io/120-work/hw-4/)
