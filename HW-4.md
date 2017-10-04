@@ -23,3 +23,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Michael Johnson, 50 - [hw-4 readme](https://github.com/mjohnson92/120-work/tree/master/hw-4) - [Live Self Portrait](https://mjohnson92.github.io/120-work/hw-4/)
 
 - Jon Swallow, 51 -[hw-4 readme](https://github.com/JonSwallow/120-work/tree/master/hw-4) - [Live Self Portrait](https://jonswallow.github.io/120-work/hw-4/)
+
+-Jackelyn Stob, 51 -[hw-4 readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/hw-4/readme.md) - [Live Self Portrait](https://jackelynstob.github.io/CreativeCoding1/hw-4/)
