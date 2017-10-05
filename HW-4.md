@@ -44,4 +44,4 @@ _NOTE: Please remember to include your section number after your name with your 
 
 - Meghan Goodpasture, 51 - [hw-4 readme](https://github.com/MeghanGp/120-work/tree/master/hw-4) - [Live Monster Sketch](https://meghangp.github.io/120-work/hw-4/)
 
-- Tanner Dodd, 51 [Hw-4 readme](https://github.com/Tannerite00/120-work/tree/master/Hw-4)[Monster Portrait](https://github.com/Tannerite00/120-work/Hw-4/)
+- Tanner Dodd, 51 [Hw-4 readme](https://github.com/Tannerite00/120-work/tree/master/Hw-4) [Monster Portrait](https://github.com/Tannerite00/120-work/Hw-4/)
