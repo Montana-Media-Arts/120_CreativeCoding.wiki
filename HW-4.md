@@ -39,3 +39,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - William Wohlman, 51 -[hw-4 readme](https://github.com/william-wohlman/120-work/tree/master/hw-4) - [Live Monster Portrait](https://william-wohlman.github.io/120-work/hw-4/)
 
 - Rachel Holton, 51 [hw-4 readme](https://github.com/rachel-holton-burnett/120-work/tree/master/hw-4) [Monster Sketch](https://rachel-holton-burnett.github.io/120-work/hw-4/)
+
+- Dominik Stallings, 50 [hw-4 readme](https://github.com/dominikstallings/120-work/tree/master/hw-4) [Monster Self Portrait](https://dominik.stallings.github.io/120-work/hw-4/)
