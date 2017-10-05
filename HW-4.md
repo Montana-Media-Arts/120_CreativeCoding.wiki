@@ -55,3 +55,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Kaitlin Clifford, 50 [hw-4 readme](https://github.com/kaitlinclifford/120-work/tree/master/hw-4) - [Live Self Portrait](https://kaitlinclifford.github.io/120-work/hw-4/)
 
 - Jack Lawless, 51 [hw-4 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-4) - [Monster Portrait](https://lawlessofcourse.github.io/120-work/hw-4/)
+
+-Breyer Hill, 51 [hw-4 readme] (https://github.com/breyerhill/120-work/tree/master/hw-4) - [monster portrait] (https://breyerhill.github.io/120-work/hw-4/)
