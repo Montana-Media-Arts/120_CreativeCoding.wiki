@@ -51,3 +51,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Madison, 51 [hw-4 readme](https://github.com/madisonflaget/120-work/tree/master/hw-4) - [Monster Portrait](https://madisonflaget.github.io/120-work/hw-4/)
 
 - Kevin Stevens, 51 [hw-4 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-4) - [Monster Portrait](https://mikestevens1161.github.io/120-work/hw-4/)
+
+- Kaitlin Clifford, 50 [hw-4 readme](https://github.com/kaitlinclifford/120-work/tree/master/hw-4) - [Live Self Portrait](https://kaitlinclifford.github.io/120-work/hw-4/)
