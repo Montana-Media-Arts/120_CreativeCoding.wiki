@@ -57,3 +57,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Jack Lawless, 51 [hw-4 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-4) - [Monster Portrait](https://lawlessofcourse.github.io/120-work/hw-4/)
 
 - Breyer Hill, 51 [hw-4 readme](https://github.com/breyerhill/120-work/tree/master/hw-4) - [monster portrait](https://breyerhill.github.io/120-work/hw-4/)
+
+- Eric Wilsey, 51 [hw-4 readme](https://github.com/ewilsey/120-work/tree/master/hw-4) - [Self Portrait](https://ewilsey.github.io/120-work/hw-4/)
