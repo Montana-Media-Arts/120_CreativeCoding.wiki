@@ -67,3 +67,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Daniel Cook, 51 [hw-4 readme](https://github.com/danandcook/120-work/tree/master/hw-4) - [Self Portrait](https://danandcook.github.io/120-work/hw-4/)
 
 - Leah Becker 51 [hw-4 readme](https://github.com/lbecker137/120-work/blob/master/hw_4/read-me.md) - [Monster portrait](https://lbecker137.github.io/120-work/hw_4/)
+
+- Dominic Rosatti, 51 - [hw-3 readme](https://github.com/DomTSVG/120-work/blob/master/hw-4/readme.md) - [Live "Voltorb" Sketch](https://domtsvg.github.io/120-work/hw-4/)
