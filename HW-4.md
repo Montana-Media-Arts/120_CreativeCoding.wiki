@@ -48,4 +48,4 @@ _NOTE: Please remember to include your section number after your name with your 
 
 - Allen Harguess, 50 [Hw-4 readme](https://github.com/allenharguess701/120-work/tree/master/hw-4) - [Monster Portrait](https://allenharguess701.github.io/120-work/hw-4/)
 
-- Madison, 51 [hw-4 readme](https://github.com/madisonflaget/120-work/tree/master/hw-4) - [Monster Portrait(https://madisonflaget.github.io/120-work/hw-4/)
+- Madison, 51 [hw-4 readme](https://github.com/madisonflaget/120-work/tree/master/hw-4) - [Monster Portrait](https://madisonflaget.github.io/120-work/hw-4/)
