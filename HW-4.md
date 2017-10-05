@@ -59,3 +59,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Breyer Hill, 51 [hw-4 readme](https://github.com/breyerhill/120-work/tree/master/hw-4) - [monster portrait](https://breyerhill.github.io/120-work/hw-4/)
 
 - Eric Wilsey, 51 [hw-4 readme](https://github.com/ewilsey/120-work/tree/master/hw-4) - [Self Portrait](https://ewilsey.github.io/120-work/hw-4/)
+
+- Marc Lenahan, 51 [hw-4 readme](https://github.com/MarcLenahan/120-work/tree/master/hw-4) - [Self Portrait](https://marclenahan.github.io/120-work/hw-4/)
