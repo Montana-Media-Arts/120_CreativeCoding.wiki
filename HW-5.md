@@ -50,4 +50,4 @@ As always, include lots of comments about what each section, _does_, or is _tryi
 
 _NOTE: Please remember to include your section number after your name with your submission. You should also include links for your hw-5/ repo directory and the live "Portrait" sketch._
 
-- Michael Musick, 50 - [hw-5 readme](https://montana-media-arts.github.io/120_CreativeCoding_Fall2017/hwExamples/HW-5/) - [Live "Portrait" Sketch](https://github.com/Montana-Media-Arts/120_CreativeCoding_Fall2017/tree/master/hwExamples/HW-5)
+- Michael Musick, 50 - [Live "Portrait" Sketch](https://montana-media-arts.github.io/120_CreativeCoding_Fall2017/hwExamples/HW-5/) - [hw-5 readme](https://github.com/Montana-Media-Arts/120_CreativeCoding_Fall2017/tree/master/hwExamples/HW-5)
