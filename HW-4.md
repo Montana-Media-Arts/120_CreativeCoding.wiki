@@ -76,4 +76,4 @@ _NOTE: Please remember to include your section number after your name with your 
 
 - Alex Anderlik, 51 - [hw-4 readme](https://github.com/alexanderlik/120-work/tree/master/hw-4) - [Self-Portrait](https://alexanderlik.github.io/120-work/hw-4/)
 
-- Zachary Hockenberry, 50 - [hw-4 readme](https://github.com/Zachberry777/120-work/tree/master/HW-4) - [Self-Portrait](https://ZacharyHockenberry.github.io/120-work/hw-4/)
+- Zachary Hockenberry, 50 - [hw-4 readme](https://github.com/Zachberry777/120-work/tree/master/HW-4) - [Self-Portrait](https://Zacha/OneDrive/Documents/120-work/HW-4/)
