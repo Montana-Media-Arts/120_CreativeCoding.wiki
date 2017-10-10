@@ -53,4 +53,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Michael Musick, 50 - [Live "Portrait" Sketch](https://montana-media-arts.github.io/120_CreativeCoding_Fall2017/hwExamples/HW-5/) - [hw-5 readme](https://github.com/Montana-Media-Arts/120_CreativeCoding_Fall2017/tree/master/hwExamples/HW-5)
 
 - Jon Swallow, 51 - [Live "Animation" Sketch](https://jonswallow.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/JonSwallow/120-work/tree/master/hw-5)
-- Tanner Dodd, 50 - [Live "Animation" Sketch](https://tannerite00.github.io/120-work/Hw-5/) - [Hw-5 readme](https://github.com/Tannerite00/120-work/tree/master/Hw-4)
+- Tanner Dodd, 50 - [Live "Animation" Sketch](https://tannerite00.github.io/120-work/Hw-5/) - [Hw-5 readme](https://github.com/Tannerite00/120-work/tree/master/Hw-5)
