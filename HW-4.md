@@ -77,4 +77,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Alex Anderlik, 51 - [hw-4 readme](https://github.com/alexanderlik/120-work/tree/master/hw-4) - [Self-Portrait](https://alexanderlik.github.io/120-work/hw-4/)
 
 - Zachary Hockenberry, 50 - [hw-4 readme](https://github.com/Zachberry777/120-work/tree/master/HW-4) - [Self-Portrait](https://github.com/Zachberry777/120-work/blob/master/canvas.png)
-- Thomas Clark, 50 - [hw-4 readme](https://github.com/120-work/tree/master/Hw-4) -[monster portrait](file:///C:/Users/Thomas/Desktop/MART120%20coding%201/120-work/HW-4/index.html) 
+- Thomas Clark, 50 - [hw-4 readme](https://github.com/120-work/tree/master/Hw-4) -[monster portrait](https://tclark1178.github.io/120-work/HW-4/) 
