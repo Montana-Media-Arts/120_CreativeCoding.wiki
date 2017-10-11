@@ -54,4 +54,4 @@ _NOTE: Please remember to include your section number after your name with your 
 
 - Jon Swallow, 51 - [Live "Animation" Sketch](https://jonswallow.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/JonSwallow/120-work/tree/master/hw-5)
 - Tanner Dodd, 50 - [Live "Animation" Sketch](https://tannerite00.github.io/120-work/Hw-5/) - [Hw-5 readme](https://github.com/Tannerite00/120-work/tree/master/Hw-5)
-- Jackelyn Stob, 51 - [Live "Animation" Sketch](https://jackelynstob.github.io/CreativeCoding1/hw-5/) - [Hw-5 readme] (https://github.com/jackelynstob/CreativeCoding1/tree/master/hw-5)
+- Jackelyn Stob, 51 - [Live "Animation" Sketch](https://jackelynstob.github.io/CreativeCoding1/hw-5/) - [Hw-5 readme](https://github.com/jackelynstob/CreativeCoding1/tree/master/hw-5)
