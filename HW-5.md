@@ -56,3 +56,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Tanner Dodd, 50 - [Live "Animation" Sketch](https://tannerite00.github.io/120-work/Hw-5/) - [Hw-5 readme](https://github.com/Tannerite00/120-work/tree/master/Hw-5)
 - Jackelyn Stob, 51 - [Live "Animation" Sketch](https://jackelynstob.github.io/CreativeCoding1/hw-5/) - [Hw-5 readme](https://github.com/jackelynstob/CreativeCoding1/tree/master/hw-5)
 - Toby Long, 50 - [Live "Animation" Sketch](https://stuffnthingz.github.io/120-work/hw-5/) - [Hw-5 readme](https://github.com/StuffnThingz/120-work/tree/master/hw-5)
+- Hans Sommerhoff, 50 - [Live "Animation" Sketch](https://hansolo43.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/HansOlo43/120-work/tree/master/hw-5)
