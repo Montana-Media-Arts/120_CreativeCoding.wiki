@@ -71,3 +71,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Daniel Cook, 51 [Live "Animation Sketch](https://danandcook.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/danandcook/120-work/tree/master/hw-5)
 - Michael Johnson, 50 [Live "Animation Sketch](https://mjohnson92.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/mjohnson92/120-work/tree/master/hw-5)
 - Kaitlin Clifford, 50 - [Live "Animation" Sketch](https://kaitlinclifford.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/kaitlinclifford/120-work/tree/master/hw-5)
+- Leah Becker, 51 [Live "Animation" sketch](https://lbecker137.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/lbecker137/120-work/blob/master/hw-5/read-me.md)
