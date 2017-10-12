@@ -77,3 +77,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Galen Koon, 50 - [Live "Animation" Sketch"](https://galen-koon.github.io/120-Work/hw-5/) - [hw-5 readme](https://github.com/galen-koon/120-Work/tree/master/hw-5)
 - Dominic Rosatti, 51 - [Live "Animation" Sketch"](https://domtsvg.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/DomTSVG/120-work/blob/master/hw-5/readme.md)
 - Eric Wilsey, 51 - [Live "Animation" Sketch"](https://ewilsey.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/ewilsey/120-work/blob/master/hw-5/readme.md)
+- Jack Lawless, 51 - [Live "Animation" Sketch](https://lawlessofcourse.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-5)
