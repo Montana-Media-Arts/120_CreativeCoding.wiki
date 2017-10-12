@@ -65,3 +65,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Trason Provence, 51 [Live "Animation" Sketch](https://trason-provence.github.io/120-work/hw-5) - [hw-5 readme](https://github.com/trason-provence/120-work/tree/master/hw-5)
 - Allen Harguess, 50 [Live "Animation" Sketch](https://allenharguess701.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/allenharguess701/120-work/tree/master/hw-5)
 - Mike Stevens, 51 [Live "Animation" Sketch](https://mikestevens1161.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-5)
+- Katy Spence, 50 [Live "Animation" Sketch](https://katyspence.github.io/120-work/hw-5/) - [hw-5 readme]((https://github.com/katyspence/120-work/tree/master/hw-5)
