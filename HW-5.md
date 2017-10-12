@@ -61,3 +61,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Dominik Stallings, 50 - [Live "Animation" Sketch](https://dominikstallings.github.io/120-work/hw-5/) - [hw-5readme](https://github.com/dominikstallings/120-work/tree/master/hw-5)
 - Benjamin Agosto, 51 - [Live "Animation" Sketch](https://Benji0130.github.io/120-Work/hw-5)
 [hw-5 readme](https://github.com/Benji0130/120-Work/tree/master/hw-5)
+- Madison Flaget, 51 [Live Sketch](https://github.com/madisonflaget/120-work/blob/master/hw-5/index.html) - [hw-5 Readme](https://github.com/madisonflaget/120-work/tree/master/hw-5)
