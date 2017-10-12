@@ -78,3 +78,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Dominic Rosatti, 51 - [Live "Animation" Sketch"](https://domtsvg.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/DomTSVG/120-work/blob/master/hw-5/readme.md)
 - Eric Wilsey, 51 - [Live "Animation" Sketch"](https://ewilsey.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/ewilsey/120-work/blob/master/hw-5/readme.md)
 - Jack Lawless, 51 - [Live "Animation" Sketch](https://lawlessofcourse.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-5)
+- Rachel Agosto, 51 - [Live "Animation" Sketch] (http://rachelagosto.github.io/120-work/HW-5/) - [HW-5 readme] https://github.com/RachelAgosto/120-work/tree/master/HW-5
