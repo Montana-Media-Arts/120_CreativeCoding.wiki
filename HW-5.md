@@ -68,3 +68,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Katy Spence, 50 [Live "Animation" Sketch](https://katyspence.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/katyspence/120-work/tree/master/hw-5)
 - Rachel Holton, 51 [hw-5 readme](https://github.com/rachel-holton-burnett/120-work/tree/master/hw-5) [Animated Drawing](https://rachel-holton-burnett.github.io/120-work/hw-5/)
 - Jacob Williams, 50 [Live "Animation Sketch](https://jaketheflare.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/JakeTheFlare/120-work/tree/master/hw-5)
+- Daniel Cook, 51 [Live "Animation Sketch](https://danandcook.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/danandcook/120-work/tree/master/hw-5)
