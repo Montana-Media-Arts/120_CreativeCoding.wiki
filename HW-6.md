@@ -1,3 +1,50 @@
+# HW 6<br>Algorithmic Sketch
+
+Algorithmic art is that which creates itself through algorithms dictating the process and details of an emergent work. These works will leverage mathematical functions, randomness, logic, and in recent years complex machine-learning & decision making.
+
+**TODO:** Read the ["algorithmic art" article on wikipedia](https://en.wikipedia.org/wiki/Algorithmic_art).
+
+## Specification
+
+Unlike your previous p5 homework projects, where you explicitly coded each shape, you are to create an algorithmic sketch this week. This algorithmic sketch should leverage the `draw {}` function to create an evolving, algorithmic sketch.
+
+This sketch should;
+
+- Use 'global' variables (variables declared outside of `setup{}` and `draw{}`) which, are re-assigned every iteration of the draw loop.
+
+  - The global variables can change in relationship to themselves,
+  - or to other variables.
+  - at least one of these variables, should be an object. (`var myObj = {}`)
+
+- Devise algorithms with math operators and functions to dictate these evolving relationships (i.e. you should write an algorithm that creates an artwork over time).
+
+  - You might consider using any of the math functions listed under the "math" section on the [p5 reference page](https://p5js.org/reference/). _You are expected to use at least two of the following functions._
+
+    - abs()
+    - ceil()
+    - ceil()
+    - constrain()
+    - floor()
+    - pow()
+    - round()
+    - sq()
+    - sqrt()
+
+  - This is in addition to the standard math operators. _You are expected to use each of the following at least once_.
+
+    - Addition/Subtraction (`+, -`)
+    - Multiplication (`*`)
+    - Division (`/`) (_remember to avoid divide by 0 errors_)
+    - [Modulo](https://en.wikipedia.org/wiki/Modulo_operation) (`%`)
+
+- Use at least one random number generator (`random()`).
+- Use at the map function at least once (`map()`).
+
+## Suggestions
+
+You will likely want to avoid calling the `background()` function in the `draw{}` loop, as this will overwrite your evolving work. Instead, set it in `setup()`.
+
+
 ## Example
 
 I have created an example HW-6 sketch for you.
