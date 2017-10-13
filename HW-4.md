@@ -79,4 +79,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Zachary Hockenberry, 50 - [hw-4 readme](https://github.com/Zachberry777/120-work/tree/master/HW-4) - [Self-Portrait](https://github.com/Zachberry777/120-work/blob/master/canvas.png)
 - Thomas Clark, 50 - [hw-4 readme](https://github.com/tclark1178/120-work/tree/master/HW-4) -[monster portrait](https://tclark1178.github.io/120-work/HW-4/) 
 
-- Gabe Kuntz, 50  [hw-4 readme](https://github.com/Kuntz30/120-work/blob/master/HW4/read.me) - [Live "Portrait" Sketch](https://Kuntz30.github.io/120-work/HW4/)
+- Gabe Kuntz, 50  [hw-4 readme](https://github.com/Kuntz30/120-work/tree/master/HW4/read.me) - [Live "Portrait" Sketch](https://Kuntz30.github.io/120-work/HW4/)
