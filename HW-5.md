@@ -79,4 +79,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Eric Wilsey, 51 - [Live "Animation" Sketch"](https://ewilsey.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/ewilsey/120-work/blob/master/hw-5/readme.md)
 - Jack Lawless, 51 - [Live "Animation" Sketch](https://lawlessofcourse.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-5)
 - Rachel Agosto, 51 - [Live "Animation" Sketch](http://rachelagosto.github.io/120-work/HW-5/) - [HW-5 readme](https://github.com/RachelAgosto/120-work/tree/master/HW-5)
-- Thomas Clark, 50 - [live "Animation" sketch](http:///C:/Users/Thomas/Desktop/MART120%20coding%201/120-work/Hw-5/index.html) - [HW-5 readme](https://github.com/tclark1178/120-work/tree/master/Hw-5)
+- Thomas Clark, 50 - [live "Animation" sketch](http://Users/Thomas/Desktop/MART120%20coding%201/120-work/Hw-5/index.html) - [HW-5 readme](https://github.com/tclark1178/120-work/tree/master/Hw-5)
