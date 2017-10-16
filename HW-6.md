@@ -62,4 +62,4 @@ Please also feel free to look at my sketch files on the [github repository](http
 
 _Please Submit Your HW Below_
 
-Tanner Dodd, 50 [Algorithm Sketch](https://tannerite00.github.io/120-work/Hw-6/) - [Readme](https://tannerite00.github.io/120-work/Hw-6/readme)
+Tanner Dodd, 50 [Algorithm Sketch](https://tannerite00.github.io/120-work/Hw-6/) - [Readme](https://tannerite00.github.io/120-work/Hw-6/readme.md)
