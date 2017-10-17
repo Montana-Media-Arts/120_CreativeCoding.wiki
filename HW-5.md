@@ -81,3 +81,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Rachel Agosto, 51 - [Live "Animation" Sketch](http://rachelagosto.github.io/120-work/HW-5/) - [HW-5 readme](https://github.com/RachelAgosto/120-work/tree/master/HW-5)
 - Thomas Clark, 50 - [live "Animation" sketch](http://Users/Thomas/Desktop/MART120%20coding%201/120-work/Hw-5/index.html) - [HW-5 readme](https://github.com/tclark1178/120-work/tree/master/Hw-5)
 - Meghan Goodpasture, 51 - [Live Animation Sketch](https://meghangp.github.io/120-work/hw-5/) - [HW-5 readme](https://github.com/MeghanGp/120-work/tree/master/hw-5)
+-Shelby Swanson, 50 - [Live Animation](https://shelbsjean.github.io/120-works/HW-5/) - [HW-5 readme](https://github.com/shelbsjean/120-works/tree/master/HW-5) 
