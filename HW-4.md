@@ -80,3 +80,5 @@ _NOTE: Please remember to include your section number after your name with your 
 - Thomas Clark, 50 - [hw-4 readme](https://github.com/tclark1178/120-work/tree/master/HW-4) -[monster portrait](https://tclark1178.github.io/120-work/HW-4/) 
 
 - Gabe Kuntz, 50  [hw-4 readme](https://github.com/Kuntz30/120-work/tree/master/HW4/) - [Live "Portrait" Sketch](https://Kuntz30.github.io/120-work/HW4/)
+
+-Shelby Swanson, 50 [HW-4 repo](https://github.com/shelbsjean/120-works/tree/master/HW-4) - [Live "Monster" portrait](https://shelbsjean.github.io/120-works/HW-4/)
