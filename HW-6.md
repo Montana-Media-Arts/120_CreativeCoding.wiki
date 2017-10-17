@@ -64,4 +64,4 @@ _Please Submit Your HW Below_
 
 Tanner Dodd, 50 [Algorithm Sketch](https://tannerite00.github.io/120-work/Hw-6/) - [Readme](https://tannerite00.github.io/120-work/Hw-6/readme.md)
 
-Jon Swallow, 51 [Algorithm Sketch](https://jonswallow.github.io/120-work/hw-6/) - [Readme ] (https://github.com/JonSwallow/120-work/tree/master/hw-6)
+Jon Swallow, 51 [Algorithm Sketch](https://jonswallow.github.io/120-work/hw-6/) - [Readme](https://github.com/JonSwallow/120-work/tree/master/hw-6)
