@@ -69,3 +69,5 @@ Jon Swallow, 51 [Algorithm Sketch](https://jonswallow.github.io/120-work/hw-6/) 
 Jackelyn Stob, 51 [Algorithm Sketch](https://jackelynstob.github.io/CreativeCoding1/hw-6/) - [Readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/hw-6/readme.md)
 
 Galen Koon, 50 [Algorithm Sketch](https://galen-koon.github.io/120-Work/hw-6/) - [Readme](https://github.com/galen-koon/120-Work/tree/master/hw-6)
+
+Benjamin Agosto, 51 [Algorithm Sketch](https://github.com/Benji0130/120-Work/hw-6/) - [Readme] (https://github.com/Benji0130/120-Work/blob/master/hw-6/readme.md)
