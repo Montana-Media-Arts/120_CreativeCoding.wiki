@@ -70,4 +70,4 @@ Jackelyn Stob, 51 [Algorithm Sketch](https://jackelynstob.github.io/CreativeCodi
 
 Galen Koon, 50 [Algorithm Sketch](https://galen-koon.github.io/120-Work/hw-6/) - [Readme](https://github.com/galen-koon/120-Work/tree/master/hw-6)
 
-Benjamin Agosto, 51 [Algorithm Sketch](https://github.com/Benji0130/120-Work/hw-6/) - [Readme] (https://github.com/Benji0130/120-Work/blob/master/hw-6/readme.md)
+Benjamin Agosto, 51 [Algorithm Sketch](https://github.com/Benji0130/120-Work/blob/master/hw-6/sketch.js) - [Readme] (https://github.com/Benji0130/120-Work/blob/master/hw-6/readme.md)
