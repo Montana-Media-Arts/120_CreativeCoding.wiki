@@ -76,4 +76,4 @@ Trason Provence, 51 [Algorithm Sketch](https://trason-provence.github.io/120-wor
 
 Eric Wilsey, 51 [Algorithm Sketch](https://ewilsey.github.io/120-work/hw-6) - [Readme](https://github.com/ewilsey/120-work/tree/master/hw-6)
 
-Kevin Stevens, 51 [Algorithm Sketch]()[Readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-6)
+Kevin Stevens, 51 [Algorithm Sketch](https://mikestevens1161.github.io/120-work/hw-6/) - [Readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-6)
