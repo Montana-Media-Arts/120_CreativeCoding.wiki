@@ -73,3 +73,5 @@ Galen Koon, 50 [Algorithm Sketch](https://galen-koon.github.io/120-Work/hw-6/) -
 Benjamin Agosto, 51 [Algorithm Sketch](https://Benji0130.github.io/120-Work/hw-6) - [Readme](https://github.com/Benji0130/120-Work/tree/master/hw-6)
 
 Trason Provence, 51 [Algorithm Sketch](https://trason-provence.github.io/120-work/hw-6) - [Readme](https://github.com/trason-provence/120-work/tree/master/hw-6)
+
+Eric Wilsey, 51 [Algorithm Sketch](https://ewilsey.github.io/120-work/hw-6) - [Readme](https://github.com/ewilsey/120-work/tree/master/hw-6)
