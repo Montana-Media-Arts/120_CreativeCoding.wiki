@@ -66,5 +66,4 @@ Tanner Dodd, 50 [Algorithm Sketch](https://tannerite00.github.io/120-work/Hw-6/)
 
 Jon Swallow, 51 [Algorithm Sketch](https://jonswallow.github.io/120-work/hw-6/) - [Readme](https://github.com/JonSwallow/120-work/tree/master/hw-6)
 
-Jackelyn Stob, 51 [Algorithm Sketch](https://jackelynstob.github.io/CreativeCoding1/hw-6/) - [Readme] 
-(https://github.com/jackelynstob/CreativeCoding1/blob/master/hw-6/readme.md)
+Jackelyn Stob, 51 [Algorithm Sketch](https://jackelynstob.github.io/CreativeCoding1/hw-6/) - [Readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/hw-6/readme.md)
