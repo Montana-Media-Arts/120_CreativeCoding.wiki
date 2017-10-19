@@ -79,3 +79,5 @@ Eric Wilsey, 51 [Algorithm Sketch](https://ewilsey.github.io/120-work/hw-6) - [R
 Kevin Stevens, 51 [Algorithm Sketch](https://mikestevens1161.github.io/120-work/hw-6/) - [Readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-6)
 
 Zachary Hockenberry, 50 [Algorithm Sketch](file:///C:/Users/Zacha/OneDrive/Documents/120-work/HW-6/index.html) - [Readme](https://github.com/Zachberry777/120-work/tree/master/HW-6)
+
+Hans Sommerhoff, 50 [Algorithm Sketch](https://hansolo43.github.io/120-work/hw-6/) - [Readme](https://github.com/HansOlo43/120-work/tree/master/hw-6)
