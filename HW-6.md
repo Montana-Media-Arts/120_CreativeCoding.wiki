@@ -87,3 +87,5 @@ Rachel Holton, 51 [Algorithmic Sketch](https://rachel-holton-burnett.github.io/1
 Katy Spence, 50 [Algorithmic Sketch](https://katyspence.github.io/120-work/hw-6/) - [Readme](https://github.com/katyspence/120-work/tree/master/hw-6) 
 
 Dominik Stallings, 50 [Algorithmic Sketch](https://dominikstallings.github.io/120-work/hw-6/) - [Readme](https://github.com/dominikstallings/120-work/tree/master/hw-6/)
+
+Meghan Goodpasture, 51 [Algorithmic Sketch](https://meghangp.github.io/120-work/hw-6/) - [Readme](https://github.com/MeghanGp/120-work/tree/master/hw-6)
