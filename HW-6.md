@@ -93,3 +93,5 @@ Meghan Goodpasture, 51 [Algorithmic Sketch](https://meghangp.github.io/120-work/
 Madison FLaget, 51 [Algorithmic Sketch - Rainy Drive in the Forest](https://madisonflaget.github.io/120-work/hw-6/) - [Readme](https://github.com/madisonflaget/120-work/tree/master/hw-6)
 
 Allen Harguess, 50 [Algorithmic Sketch](https://allenharguess701.github.io/120-work/hw-6/) - [Readme](https://github.com/allenharguess701/120-work/tree/master/hw-6)
+
+Jacob Williams, 50 [Algorithmic Sketch](https://jaketheflare.github.io/120-work/hw-6/) - [hw-6 readme](https://github.com/JakeTheFlare/120-work/tree/master/hw-6)
