@@ -109,3 +109,5 @@ Kaitlin Clifford, 50 [Algorithm Sketch](https://kaitlinclifford.github.io/120-wo
 Leah Becker, 51 [Algorithmic sketch](https://lbecker137.github.io/120-work/hw-6/) - [hw-6 readme](https://github.com/lbecker137/120-work/blob/master/hw-6/read-me.md)
 
 Breyer hill, 51 [Algorithmic Sketch](https://breyerhill.github.io/120-work/hw-6/) - [Readme](https://github.com/breyerhill/120-work/blob/master/hw-6/readme.md)
+
+Marc Lenahan, 50 [Algorithmic Sketch](https://marclenahan.github.io/120-work/hw-6/) - [Readme](https://github.com/MarcLenahan/120-work/tree/master/hw-6)
