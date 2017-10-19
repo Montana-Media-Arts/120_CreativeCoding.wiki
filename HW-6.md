@@ -111,3 +111,5 @@ Leah Becker, 51 [Algorithmic sketch](https://lbecker137.github.io/120-work/hw-6/
 Breyer hill, 51 [Algorithmic Sketch](https://breyerhill.github.io/120-work/hw-6/) - [Readme](https://github.com/breyerhill/120-work/blob/master/hw-6/readme.md)
 
 Marc Lenahan, 50 [Algorithmic Sketch](https://marclenahan.github.io/120-work/hw-6/) - [Readme](https://github.com/MarcLenahan/120-work/tree/master/hw-6)
+
+Jerri Royland, 51 [Algorithmic Sketch](https://jerrifay.github.io/120-work/hw-6/) - [Readme](https://github.com/JerriFaye/120-work/tree/master/hw-6)
