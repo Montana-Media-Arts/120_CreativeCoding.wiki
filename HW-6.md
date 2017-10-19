@@ -113,3 +113,5 @@ Breyer hill, 51 [Algorithmic Sketch](https://breyerhill.github.io/120-work/hw-6/
 Marc Lenahan, 50 [Algorithmic Sketch](https://marclenahan.github.io/120-work/hw-6/) - [Readme](https://github.com/MarcLenahan/120-work/tree/master/hw-6)
 
 Jerri Royland, 51 [Algorithmic Sketch](https://jerrifaye.github.io/120-work/hw-6/) - [Readme](https://github.com/JerriFaye/120-work/tree/master/hw-6)
+
+Dominic Rosatti, 51 [Algorithmic Sketch](https://DomTSVG.github.io/120-work/hw-6/) - [Readme](https://github.com/DomTSVG/120-work/tree/master/hw-6)
