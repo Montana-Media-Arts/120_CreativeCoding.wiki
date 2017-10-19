@@ -85,3 +85,5 @@ Hans Sommerhoff, 50 [Algorithm Sketch](https://hansolo43.github.io/120-work/hw-6
 Rachel Holton, 51 [Algorithmic Sketch](https://rachel-holton-burnett.github.io/120-work/hw-6/) - [Readme](https://github.com/rachel-holton-burnett/120-work/tree/master/hw-6) 
 
 Katy Spence, 50 [Algorithmic Sketch](https://katyspence.github.io/120-work/hw-6/) - [Readme](https://github.com/katyspence/120-work/tree/master/hw-6) 
+
+Dominik Stallings, 50 [Algorithmic Sketch](https://dominikstallings.github.io/120-work/hw-6/) - [Readme](https://github.com/dominikstallings/120-work/tree/master/hw-6/
