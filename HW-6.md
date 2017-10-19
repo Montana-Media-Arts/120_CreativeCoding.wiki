@@ -117,3 +117,5 @@ Jerri Royland, 51 [Algorithmic Sketch](https://jerrifaye.github.io/120-work/hw-6
 Dominic Rosatti, 51 [Algorithmic Sketch](https://DomTSVG.github.io/120-work/hw-6/) - [Readme](https://github.com/DomTSVG/120-work/tree/master/hw-6)
 
 Tobin Long, 50 [Algorithmic Sketch](https://stuffnthingz.github.io/120-work/hw-6/) - [Readme](https://github.com/StuffnThingz/120-work/tree/master/hw-6)
+
+Rachel Agosto, 50 [Algorithmic Sketch](https://rachelagosto.github.io/120-work/hw-6/) - [Readme](https://github.com/RachelAgosto/120-work/tree/master/hw-6)
