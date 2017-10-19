@@ -101,3 +101,5 @@ Daniel Cook, 51 [Algorithmic Sketch](https://danandcook.github.io/120-work/hw-6/
 Michael Johnson, 50 [Algorithmic Sketch](https://mjohnson92.github.io/120-work/hw-6/) - [hw-6 readme](https://github.com/mjohnson92/120-work/tree/master/hw-6)
 
 Jack Lawless, 51 [Algorithmic Sketch](https://lawlessofcourse.github.io/120-work/hw-6/) - [hw-6 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-6)
+
+Manuela Cardenas de la Miyar, 50 [Algorithmic Sketch](https://dmecam.github.io/120-work/hw-6/) - [hw-6 readme](https://github.com/DMecam/120-work/tree/master/hw-6)
