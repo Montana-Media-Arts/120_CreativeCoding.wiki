@@ -2,7 +2,7 @@
 
 For your homework this week, you are to download the "bouncing ball" code package from the following link.
 
-- **[Code Download]**](https://github.com/Montana-Media-Arts/120_CreativeCoding_Fall2017/raw/master/hwExamples/HW-7/HW-7.zip)
+- [**Code Download**](https://github.com/Montana-Media-Arts/120_CreativeCoding_Fall2017/raw/master/hwExamples/HW-7/HW-7.zip)
 
 #### Part 1
 
