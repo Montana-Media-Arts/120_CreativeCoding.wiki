@@ -26,4 +26,4 @@ When you are done, upload your links to this Wiki page, as usual.
 
 _Please Submit Your HW Below_
 
-- Person 1, [Live Sketch]() - [git directory]()
+- Person 1, Section XX; [Live Sketch]() - [git directory]()
