@@ -1,0 +1,29 @@
+# HW 7 | Describe then Alter the Bouncing Ball
+
+For your homework this week, you are to download the "bouncing ball" code package from the following link.
+
+- **[Code Download]**](https://github.com/Montana-Media-Arts/120_CreativeCoding_Fall2017/raw/master/hwExamples/HW-7/HW-7.zip)
+
+#### Part 1
+
+In the `readme.md` file, you should then;
+
+- Describe, in detail, what the original code is doing. Make sure to address;
+    1. Why is it working the way it is?
+    2. What does each line do?
+    3. How can you make the ball change direction?
+
+#### Part 2
+
+Alter the code and make it more "interesting". Make changes to the Bouncing Ball sketch that make it more interesting to you. Please must some of the additional techniques presented this week.
+
+#### Part 3
+
+When you are done, upload your links to the [Wiki page, as usual]().
+
+
+# SUBMISSIONS
+
+_Please Submit Your HW Below_
+
+- Person 1, [Live Sketch]() - [git directory]()

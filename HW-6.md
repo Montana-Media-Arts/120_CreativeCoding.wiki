@@ -1,4 +1,4 @@
-# HW 6<br>Algorithmic Sketch
+# HW 6 | Algorithmic Sketch
 
 Algorithmic art is that which creates itself through algorithms dictating the process and details of an emergent work. These works will leverage mathematical functions, randomness, logic, and in recent years complex machine-learning & decision making.
 
@@ -82,9 +82,9 @@ Zachary Hockenberry, 50 [Algorithm Sketch](file:///C:/Users/Zacha/OneDrive/Docum
 
 Hans Sommerhoff, 50 [Algorithm Sketch](https://hansolo43.github.io/120-work/hw-6/) - [Readme](https://github.com/HansOlo43/120-work/tree/master/hw-6)
 
-Rachel Holton, 51 [Algorithmic Sketch](https://rachel-holton-burnett.github.io/120-work/hw-6/) - [Readme](https://github.com/rachel-holton-burnett/120-work/tree/master/hw-6) 
+Rachel Holton, 51 [Algorithmic Sketch](https://rachel-holton-burnett.github.io/120-work/hw-6/) - [Readme](https://github.com/rachel-holton-burnett/120-work/tree/master/hw-6)
 
-Katy Spence, 50 [Algorithmic Sketch](https://katyspence.github.io/120-work/hw-6/) - [Readme](https://github.com/katyspence/120-work/tree/master/hw-6) 
+Katy Spence, 50 [Algorithmic Sketch](https://katyspence.github.io/120-work/hw-6/) - [Readme](https://github.com/katyspence/120-work/tree/master/hw-6)
 
 Dominik Stallings, 50 [Algorithmic Sketch](https://dominikstallings.github.io/120-work/hw-6/) - [Readme](https://github.com/dominikstallings/120-work/tree/master/hw-6/)
 
