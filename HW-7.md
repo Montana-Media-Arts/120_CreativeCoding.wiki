@@ -19,7 +19,7 @@ Alter the code and make it more "interesting". Make changes to the Bouncing Ball
 
 #### Part 3
 
-When you are done, upload your links to the [Wiki page, as usual]().
+When you are done, upload your links to this Wiki page, as usual.
 
 
 # SUBMISSIONS
