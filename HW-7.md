@@ -27,3 +27,4 @@ When you are done, upload your links to this Wiki page, as usual.
 _Please Submit Your HW Below_
 
 - Person 1, Section XX; [Live Sketch]() - [git directory]()
+Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Git Directory](https://github.com/JonSwallow/120-work/tree/master/hw-7)
