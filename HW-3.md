@@ -64,4 +64,4 @@ Hello World!"](https://tclark1178.github.io/120-work/HW-3/)
 
 #### Late Submissions
 
-- Daine Gostas, 50 [HW-3 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-3) - [Live Example](https://daine-gostas.github.io/120-work/HW-3/)
+- Daine Gostas, 50 [HW-3 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-3) - [Live Example](https://daine-gostas.github.io/120-work/HW-3/) - COMPLETED!😄
