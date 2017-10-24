@@ -83,3 +83,4 @@ _NOTE: Please remember to include your section number after your name with your 
 - Meghan Goodpasture, 51 - [Live Animation Sketch](https://tclark1178.github.io/120-work/Hw-5/) - [HW-5 readme](https://github.com/MeghanGp/120-work/tree/master/hw-5)
 - Shelby Swanson, 50 - [Live Animation](https://shelbsjean.github.io/120-works/HW-5/) - [HW-5 readme](https://github.com/shelbsjean/120-works/tree/master/HW-5) 
 - Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/hw-5/) - [HW-5 readme](https://github.com/levigoddard/120-work/blob/master/hw-5/readme.md)
+- Rachel Bietry, 51 - [Live "Animation" Sketch](https://rbietry.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/rbietry/120-work/tree/master/hw-5)
