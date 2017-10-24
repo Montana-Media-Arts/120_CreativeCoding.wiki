@@ -30,3 +30,4 @@ _Please Submit Your HW Below_
 ---
 Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Git Directory](https://github.com/JonSwallow/120-work/tree/master/hw-7)
 - Tanner Dodd, 50 [Live Sketch](https://tannerite00.github.io/120-work/HW-7/) - [Git Directory](https://github.com/Tannerite00/120-work/blob/master/HW-7/readme.md)
+- Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/hw-7/) - [HW-7 readme](https://github.com/levigoddard/120-work/blob/master/hw-7/readme.md)
