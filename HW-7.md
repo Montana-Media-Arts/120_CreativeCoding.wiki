@@ -27,3 +27,16 @@ When you are done, upload your links to this Wiki page, as usual.
 _Please Submit Your HW Below_
 
 - Person 1, Section XX; [Live Sketch]() - [git directory]()
+---
+Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Git Directory](https://github.com/JonSwallow/120-work/tree/master/hw-7)
+- Tanner Dodd, 50 [Live Sketch](https://tannerite00.github.io/120-work/HW-7/) - [Git Directory](https://github.com/Tannerite00/120-work/blob/master/HW-7/readme.md)
+- Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/HW-7/) - [HW-7 readme](https://github.com/levigoddard/120-work/blob/master/HW-7/readme.md)
+- Dominik Stallings, 50 - [Ballimation](https://dominikstallings.github.io/120-work/HW-7/) - [hw-7 dontreadme](https://github.com/dominikstallings/120-work/tree/master/HW-7/)
+- Tobin Long, 50 - [Sketch](https://stuffnthingz.github.io/120-work/hw-7/) - [README](https://github.com/StuffnThingz/120-work/tree/master/hw-7)
+- Madison Flaget, 51 [Live Sketch](https://madisonflaget.github.io/120-work/hw-7/) - [Git Directory](https://github.com/madisonflaget/120-work/tree/master/hw-7)
+- Meghan Goodpasture, 51 [Live Sketch](https://meghangp.github.io/120-work/hw-7/) - [Git Directory](https://github.com/MeghanGp/120-work/tree/master/hw-7)
+
+-Benjamin J. Agosto, 51 [Live Sketch](https://Benji0130.github.io/120-Work/HW-7/) - [Read Me](https://github.com/Benji0130/120-Work/tree/master/HW-7)
+
+-Trason Provence, 51 [Live Sketch](https://trason-provence.github.io/120-work/HW-7/) - [Hw-7 Readme](https://github.com/trason-provence/120-work/tree/master/HW-7)
+- Hans Sommerhoff, 50 [Live Sketch](https://hansolo43.github.io/120-work/hw-7/HW-7/) - [hw-7 readme](https://github.com/HansOlo43/120-work/tree/master/hw-7/HW-7)
