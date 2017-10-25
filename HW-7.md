@@ -32,3 +32,4 @@ Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Gi
 - Tanner Dodd, 50 [Live Sketch](https://tannerite00.github.io/120-work/HW-7/) - [Git Directory](https://github.com/Tannerite00/120-work/blob/master/HW-7/readme.md)
 - Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/HW-7/) - [HW-7 readme](https://github.com/levigoddard/120-work/blob/master/HW-7/readme.md)
 - Dominik Stallings, 50 - [Ballimation](https://dominikstallings.github.io/120-work/HW-7/) - [hw-7 dontreadme](https://github.com/dominikstallings/120-work/tree/master/HW-7/)
+- Tobin Long, 50 - [Sketch](https://stuffnthingz.github.io/120-work/hw-7/) - [README](https://github.com/StuffnThingz/120-work/tree/master/hw-7)
