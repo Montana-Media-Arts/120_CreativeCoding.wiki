@@ -39,3 +39,4 @@ Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Gi
 -Benjamin J. Agosto, 51 [Live Sketch](https://Benji0130.github.io/120-Work/HW-7/) - [Read Me](https://github.com/Benji0130/120-Work/tree/master/HW-7)
 
 -Trason Provence, 51 [Live Sketch](https://trason-provence.github.io/120-work/HW-7/) - [Hw-7 Readme](https://github.com/trason-provence/120-work/tree/master/HW-7)
+- Hans Sommerhoff, 50 [Live Sketch](https://hansolo43.github.io/120-work/hw-7/HW-7/) - [hw-7 readme](https://github.com/HansOlo43/120-work/tree/master/hw-7/HW-7)
