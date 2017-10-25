@@ -100,3 +100,5 @@ Please include your submissions here.
 - Rachel Agosto [markdown readme](https://github.com/RachelAgosto/120-work/blob/master/hw2/readme.md)
 
 #### Late Submissions
+
+- Daine Gostas, 50 [HW-2 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-2) - [Live Example](https://daine-gostas.github.io/120-work/HW-2/)
