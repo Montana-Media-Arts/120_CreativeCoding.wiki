@@ -101,4 +101,4 @@ Please include your submissions here.
 
 #### Late Submissions
 
-- Daine Gostas, 50 [HW-2 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-2) - [Live Example](https://daine-gostas.github.io/120-work/HW-2/)
+- Daine Gostas, 50 [markdown readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-2)
