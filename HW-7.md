@@ -72,3 +72,4 @@ Kaitlin Clifford, 50 [Live Sketch](https://kaitlinclifford.github.io/120-work/hw
 Dominic Rosatti, 51 [Live Sketch](https://domtsvg.github.io/120-work/hw-7/) - [Git Directory](https://github.com/domtsvg/120-work/tree/master/hw-7)
 
 - Galen Koon, 50 [Live Sketch](https://galen-koon.github.io/120-Work/hw-7/) - [ReadMe](https://github.com/galen-koon/120-Work/tree/master/hw-7)
+- Jerri Royland, 50 [Live Sketch](https://jerrifaye.github.io/120-work/HW-7/) - [ReadMe](https://github.com/jerrifaye/120-work/tree/master/HW-7)
