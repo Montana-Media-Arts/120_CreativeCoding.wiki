@@ -60,3 +60,5 @@ Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Gi
 - Michael Johnson, 51 [Live Sketch](https://mjohnson92.github.io/120-work/HW-7/) - [hw-7 readme](https://github.com/mjohnson92/120-work/tree/master/HW-7)
 
 - Eric Wilsey, 51 [Live Sketch](https://ewilsey.github.io/120-work/hw-7/) - [hw-7 readme](https://github.com/ewilsey/120-work/tree/master/hw-7)
+
+- Jackelyn Stob, 51 [Live Sketch](https://jackelynstob.github.io/CreativeCoding1/HW-7/HW-7/) - [hw-7 readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/HW-7/HW-7/readme.md) 
