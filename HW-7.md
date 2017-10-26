@@ -52,3 +52,5 @@ Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Gi
 - Jacob Williams, 50 [Live Sketch](https://jaketheflare.github.io/120-work/HW-7/) - [HW-7 readme](https://github.com/JakeTheFlare/120-work/tree/master/HW-7)
 
 - Rachel Holton, 51 [hw-7 readme](https://github.com/rachel-holton-burnett/120-work/blob/master/HW-7/readme.md) - [Bouncing Ball Sketch](https://rachel-holton-burnett.github.io/120-work/HW-7/)
+
+- Kevin Stevens, 51 [hw-7 readme](https://github.com/MikeStevens1161/120-work/tree/master/HW-7) - [Bouncing Ball Sketch](https://mikestevens1161.github.io/120-work/HW-7/)
