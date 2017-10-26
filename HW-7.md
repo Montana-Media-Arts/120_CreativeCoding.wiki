@@ -64,3 +64,5 @@ Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Gi
 - Jackelyn Stob, 51 [Live Sketch](https://jackelynstob.github.io/CreativeCoding1/HW-7/HW-7/) - [hw-7 readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/HW-7/HW-7/readme.md) 
 
 - Marc Lenahan, 50 [Live Sketch](https://marclenahan.github.io/120-work/HW-7/HW-7/), [ReadMe](https://github.com/MarcLenahan/120-work/tree/master/HW-7/HW-7)
+
+- Leah Becker, 51 [live Sketch](https://lbecker137.github.io/120-work/HW-7/HW-7/), [ReadMe](https://github.com/lbecker137/120-work/blob/master/HW-7/HW-7/readme.md)
