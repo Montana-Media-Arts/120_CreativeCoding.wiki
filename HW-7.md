@@ -44,3 +44,5 @@ Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Gi
 - Rachel Agosto, 51 [Live Sketch](http://rachelagosto.github.io/120-work/hw-7) - [Read Me](https://github.com/RachelAgosto/120-work/tree/master/hw-7)
 
 -Jack Lawless, 51 [Live Sketch](https://lawlessofcourse.github.io/120-work/hw-7/) - [Read Me](https://github.com/lawlessofcourse/120-work/blob/master/hw-7/)
+
+- Katy Spence, 50, [Live sketch](https://katyspence.github.io/120-work/HW-7/) - [Read Me](https://github.com/katyspence/120-work/blob/master/HW-7/)
