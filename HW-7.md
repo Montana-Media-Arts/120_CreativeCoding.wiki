@@ -47,4 +47,4 @@ Jon Swallow, 51 [Live Sketch](https://jonswallow.github.io/120-work/hw-7/) - [Gi
 
 - Katy Spence, 50, [Live sketch](https://katyspence.github.io/120-work/HW-7/) - [Read Me](https://github.com/katyspence/120-work/blob/master/HW-7/)
 
-- Breyer Hill, 51, [Live Sketch] (https://breyerhill.github.io/120-work/hw-7) - [Read Me] (https://github.com/breyerhill/120-work/blob/master/hw-7/readme.md)
+- Breyer Hill, 51, [Live Sketch](https://breyerhill.github.io/120-work/hw-7) - [Read Me](https://github.com/breyerhill/120-work/blob/master/hw-7/readme.md)
