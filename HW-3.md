@@ -65,3 +65,4 @@ Hello World!"](https://tclark1178.github.io/120-work/HW-3/)
 #### Late Submissions
 
 - Daine Gostas, 50 [HW-3 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-3) - [Live Example](https://daine-gostas.github.io/120-work/HW-3/) - (updated/completed)
+- Lauren Godwin, 50 - [hw-3 readme](https://github.com/laurengodwin/120-work/tree/master/hw-3) - [Live "Hello World!" Sketch](https://laurengodwin.github.io/120-work/hw-3/)
