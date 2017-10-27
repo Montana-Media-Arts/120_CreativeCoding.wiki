@@ -17,4 +17,4 @@ As always, please;
 
 _Please Submit Your HW Below_
 
-- Michael Johnson, 51 [Live Sketch](https://mjohnson92.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/mjohnson92/120-work/tree/master/hw-8)
+- Michael Johnson, 51 [Live Sketch](https://mjohnson92.github.io/120-work/hw-8/index.html) - [hw-8 readme](https://github.com/mjohnson92/120-work/tree/master/hw-8)
