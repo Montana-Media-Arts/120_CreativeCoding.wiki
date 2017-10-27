@@ -12,6 +12,8 @@ As always, please;
 - write a detailed readme.md,
 - and upload links to your live sketch and repo directory at the HW Wiki.
 
+- Michael Johnson, 51 [Live Sketch](https://mjohnson92.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/mjohnson92/120-work/tree/master/hw-8)
+
 
 # SUBMISSIONS
 
