@@ -86,3 +86,7 @@ _NOTE: Please remember to include your section number after your name with your 
 - Rachel Bietry, 51 - [hw-4 readme](https://github.com/rbietry/120-work/tree/master/hw-4/) - [Live "Monster" Portrait](https://rbietry.github.io/120-work/hw-4/)
 - Cory Paringer, 51 - [hw-4 readme](https://github.com/corypari/120-work/tree/master/hw-4) - [Self-Portrait](https://corypari.github.io/120-work/hw-4/)
 - Lauren Godwin, 50 - [hw-3 readme](https://github.com/laurengodwin/120-work/tree/master/hw-4) - [Live "Hello World!" Sketch](https://laurengodwin.github.io/120-work/hw-4/)
+
+#### Late Submissions
+
+- Daine Gostas, 50 [HW-4 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-4) - [Live Example](https://daine-gostas.github.io/120-work/HW-4/)
