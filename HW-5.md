@@ -85,3 +85,7 @@ _NOTE: Please remember to include your section number after your name with your 
 - Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/hw-5/) - [HW-5 readme](https://github.com/levigoddard/120-work/blob/master/hw-5/readme.md)
 - Rachel Bietry, 51 - [Live "Animation" Sketch](https://rbietry.github.io/120-work/hw-5/) - [hw-5 readme](https://github.com/rbietry/120-work/tree/master/hw-5)
 - Cory Paringer, 51 - [Live "Animation" Sketch](https://corypari.github.io/120-work/hw-5/) - [HW-5 readme](https://github.com/corypari/120-work/tree/master/hw-5)
+
+#### Late Submissions
+
+- Daine Gostas, 50 [HW-5 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-5) - [Live "Animation" Sketch](https://daine-gostas.github.io/120-work/HW-5/)
