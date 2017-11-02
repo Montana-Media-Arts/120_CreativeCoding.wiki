@@ -37,3 +37,4 @@ _Please Submit Your HW Below_
 - Eric Wilsey, 51 [live sketch](https://ewilsey.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/ewilsey/120-work/blob/master/hw-8/readme.md)
 - Jackelyn Stob, 51 [live sketch](https://jackelynstob.github.io/CreativeCoding1/hw-8/) - [hw-8 readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/hw-8/readme.md)
 - Galen Koon, 50 [Live Sketch](https://galen-koon.github.io/120-Work/hw-8/) - [hw-8 readme](https://github.com/galen-koon/120-Work/tree/master/hw-8)
+- Marc Lenahan, 50 [Live Sketch](https://marclenahan.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/MarcLenahan/120-work/tree/master/hw-8)
