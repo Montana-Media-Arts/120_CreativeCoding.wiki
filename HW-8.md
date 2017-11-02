@@ -31,4 +31,4 @@ _Please Submit Your HW Below_
 - Rachel Agosto, 51 [Live Sketch](https://rachelagosto.github.io/120-work/hw-8/) - [hw-8 Readme](https://github.com/RachelAgosto/120-work/tree/master/hw-8)
 - Kaitlin Clifford, 50 [Live Sketch](https://kaitlinclifford.github.io/120-work/hw-8/) - [hw-8 readme ](https://github.com/kaitlinclifford/120-work/tree/master/hw-8)
 - Katy Spence, 50 [Live Sketch](https://katyspence.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/katyspence/120-work/tree/master/hw-8)
-- Breyer Hill, 51 [Live Sketch] (https://breyerhill.github.io/120-work/hw-8) - [hw-8 readme] (https://github.com/breyerhill/120-work/blob/master/hw-8/readme.md)
+- Breyer Hill, 51 [Live Sketch](https://breyerhill.github.io/120-work/hw-8) - [hw-8 readme](https://github.com/breyerhill/120-work/blob/master/hw-8/readme.md)
