@@ -27,3 +27,4 @@ _Please Submit Your HW Below_
 - Hans Sommerhoff, 50 [Live Sketch](https://hansolo43.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/HansOlo43/120-work/tree/master/hw-8)
 - Tanner Dodd, 50 [Live Sketch](https://tannerite00.github.io/120-work/Hw-8/) - [hw-8 readme](https://github.com/Tannerite00/120-work/blob/master/Hw-8/readme.md)
 - Kevin Stevnes, 51 [Live Sketch](https://mikestevens1161.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-8)
+- Meghan Goodpasture, 51 [Live Sketch](https://meghangp.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/MeghanGp/120-work/tree/master/hw-8)
