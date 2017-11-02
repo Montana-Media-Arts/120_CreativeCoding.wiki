@@ -29,3 +29,5 @@ _Please Submit Your HW Below_
 - Kevin Stevnes, 51 [Live Sketch](https://mikestevens1161.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-8)
 - Allen Harguess, 50 [Live Sketch](https://allenharguess701.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/allenharguess701/120-work/tree/master/hw-8)
 - Dominic Rosatti, 51 [Live Sketch](https://domtsvg.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/domtsvg/120-work/tree/master/hw-8)
+- Rachel Holton, 51 [Sketch](https://rachel-holton-burnett.github.io/120-work/hw-8/) - [hw-8 readme]
+(https://github.com/rachel-holton-burnett/120-work/tree/master/hw-8) 
