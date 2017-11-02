@@ -29,3 +29,4 @@ _Please Submit Your HW Below_
 - Kevin Stevnes, 51 [Live Sketch](https://mikestevens1161.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/MikeStevens1161/120-work/tree/master/hw-8)
 - Allen Harguess, 50 [Live Sketch](https://allenharguess701.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/allenharguess701/120-work/tree/master/hw-8)
 - Rachel Agosto, 51 [Live Sketch](https://rachelagosto.github.io/120-work/hw-8/) - [hw-8 Readme](https://github.com/RachelAgosto/120-work/tree/master/hw-8)
+- Kaitlin Clifford, 50 [Live Sketch](https://kaitlinclifford.github.io/120-work/hw-8/) - [hw-8 readme ](https://github.com/kaitlinclifford/120-work/tree/master/hw-8)
