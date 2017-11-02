@@ -89,3 +89,4 @@ _NOTE: Please remember to include your section number after your name with your 
 #### Late Submissions
 
 - Daine Gostas, 50 [HW-5 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-5) - [Live "Animation" Sketch](https://daine-gostas.github.io/120-work/HW-5/)
+- Jerri Royland, 50 [hw-5 readme](https://github.com/jerrifaye/120-work/tree/master/hw-5) - [Live "Animation" Sketch](https://jerrifaye.github.io/120-work/hw-5/)
