@@ -35,3 +35,4 @@ _Please Submit Your HW Below_
 - Jacob Williams, 50 [Live Sketch](https://jaketheflare.github.io/120-work/hw-8/) - [HW-8 readme](https://github.com/JakeTheFlare/120-work/tree/master/hw-8)
 - Leah Becker, 51 [live sketch](https://lbecker137.github.io/120-work/hw-8/) - [HW-8 readme](https://github.com/lbecker137/120-work/blob/master/hw-8/readme.md)
 - Eric Wilsey, 51 [live sketch](https://ewilsey.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/ewilsey/120-work/blob/master/hw-8/readme.md)
+- Jackelyn Stob, 51 [live sketch](https://jackelynstob.github.io/CreativeCoding1/hw-8/) - [hw-8 readme](https://github.com/jackelynstob/CreativeCoding1/blob/master/hw-8/readme.md)
