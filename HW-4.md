@@ -90,3 +90,4 @@ _NOTE: Please remember to include your section number after your name with your 
 #### Late Submissions
 
 - Daine Gostas, 50 [HW-4 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-4) - [Live "Monster" Portrait](https://daine-gostas.github.io/120-work/HW-4/)
+- Jerri Royland, 50 [hw-4 readme](https://github.com/jerrifaye/120-work/tree/master/hw-4) - [Live Self-Portrait](https://jerrifaye.github.io/120-work/hw-4/)
