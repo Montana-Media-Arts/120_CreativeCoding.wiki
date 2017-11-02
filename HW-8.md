@@ -33,3 +33,4 @@ _Please Submit Your HW Below_
 - Katy Spence, 50 [Live Sketch](https://katyspence.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/katyspence/120-work/tree/master/hw-8)
 - Breyer Hill, 51 [Live Sketch](https://breyerhill.github.io/120-work/hw-8) - [hw-8 readme](https://github.com/breyerhill/120-work/blob/master/hw-8/readme.md)
 - Jacob Williams, 50 [Live Sketch](https://jaketheflare.github.io/120-work/hw-8/) - [HW-8 readme](https://github.com/JakeTheFlare/120-work/tree/master/hw-8)
+-Leah Becker, 51 [live sketch](https://lbecker137.github.io/120-work/hw-8/) - [HW-8 readme](https://github.com/lbecker137/120-work/blob/master/hw-8/readme.md)
