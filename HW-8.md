@@ -40,3 +40,4 @@ _Please Submit Your HW Below_
 - Marc Lenahan, 50 [Live Sketch](https://marclenahan.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/MarcLenahan/120-work/tree/master/hw-8)
 - Jerri Royland, 50 [Live Sketch](https://jerrifaye.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/jerrifaye/120-work/tree/master/hw-8)
 - Jack Lawless, 51 [Live Sketch](https://lawlessofcourse.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-8)
+- Daniel Cook, 51 [Live Sketch](https://danandcook.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/danandcook/120-work/tree/master/hw-8)
