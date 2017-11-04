@@ -82,3 +82,5 @@ Thomas Clark, 50 [live sketch] () - [Git Directory](https://github.com/tclark117
 #### Late Submissions
 
 - Daine Gostas, 50 [HW-7 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-7) - [Live Sketch](https://daine-gostas.github.io/120-work/HW-7/)
+
+- Zachary Hockenberry, 50 [Live Sketch](file:///C:/Users/Zacha/OneDrive/Documents/120-work/HW-7/index.html) - [readme](https://github.com/Zachberry777/120-work/tree/master/HW-7)
