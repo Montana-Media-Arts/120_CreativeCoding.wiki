@@ -78,3 +78,7 @@ Thomas Clark, 50 [live sketch] () - [Git Directory](https://github.com/tclark117
 - Manuela Cardenas de la Miyar, 50 [Live Sketch](https://dmecam.github.io/120-work/hw-7/) - [readme](https://github.com/DMecam/120-work/tree/master/hw-7)
 
 - Daniel Cook, 51 [Live Sketch](https://danandcook.github.io/120-work/hw-7/) - [readme](https://github.com/danandcook/120-work/tree/master/hw-7)
+
+#### Late Submissions
+
+- Daine Gostas, 50 [HW-7 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-7) - [Live Sketch](https://daine-gostas.github.io/120-work/HW-7/)
