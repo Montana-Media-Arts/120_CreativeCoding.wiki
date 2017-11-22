@@ -120,7 +120,7 @@ Tobin Long, 50 [Algorithmic Sketch](https://stuffnthingz.github.io/120-work/hw-6
 
 Rachel Agosto, 50 [Algorithmic Sketch](https://rachelagosto.github.io/120-work/hw-6/) - [Readme](https://github.com/RachelAgosto/120-work/tree/master/hw-6)
 
-Thomas Clark, 50 - [Algorithmic Sketch](tclark1178/120-work/blob/master/Hw-6/sketch.js) - [Readme](https://github.com/tclark1178/120-work/tree/master/Hw-6)
+Thomas Clark, 50 - [Algorithmic Sketch](https://tclark1178.github.io/120-work/Hw-6/) - [Readme](https://github.com/tclark1178/120-work/tree/master/Hw-6)
 
 #### Late Submissions
 
