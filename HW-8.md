@@ -51,3 +51,5 @@ _Please Submit Your HW Below_
 - Zachary Hockenberry, 50 [live Sketch](file:///C:/Users/Zacha/OneDrive/Documents/120-work/HW-8/index.html) - [HW-8 readme](https://github.com/Zachberry777/120-work/tree/master/HW-8) 
 
 - Lauren Godwin, 50 [live Sketch](https://laurengodwin.github.io/120-work/hw-8/) - [HW-8 readme](https://github.com/laurengodwin/120-work/tree/master/hw-8) 
+
+- Thomas Clark, 50 [live Sketch](https://tclark1178.github.io/120-work/HW-8/) - [HW-8 readme](https://github.com/tclark1178/120-work/tree/master/HW-8) 
