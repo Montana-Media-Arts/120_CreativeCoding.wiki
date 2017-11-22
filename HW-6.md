@@ -126,4 +126,5 @@ Thomas Clark, 50 - [Algorithmic Sketch](https://tclark1178.github.io/120-work/Hw
 
 - Daine Gostas, 50 [HW-6 readme](https://github.com/Daine-Gostas/120-work/tree/master/HW-6) - [Live Algorithmic Sketch](https://daine-gostas.github.io/120-work/HW-6/)
 - Lauren Godwin, 50 [Live Algorithmic Sketch](https://laurengodwin.github.io/120-work/hw-6/) - [Readme](https://github.com/laurengodwin/120-work/tree/master/hw-6)
+- Thomas Clark, 50 - [Algorithmic Sketch](https://tclark1178.github.io/120-work/Hw-6/) - [Readme](https://github.com/tclark1178/120-work/tree/master/Hw-6) 
 
