@@ -88,3 +88,5 @@ Thomas Clark, 50 [live sketch](https://tclark1178.github.io/120-work/HW-7/) - [G
 - Lauren Godwin, 50 [Live Sketch](https://laurengodwin.github.io/120-work/hw-7/) - [readme](https://github.com/laurengodwin/120-work/tree/master/hw-7)
 
 - Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/HW-7/) - [HW-5 readme](https://github.com/levigoddard/120-work/blob/master/HW-7/readme.md)
+
+- Thomas Clark, 50 [live sketch](https://tclark1178.github.io/120-work/HW-7/) - [Git Directory](https://github.com/tclark1178/120-work/tree/master/HW-7)
