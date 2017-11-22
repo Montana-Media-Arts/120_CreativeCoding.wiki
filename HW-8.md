@@ -42,7 +42,7 @@ _Please Submit Your HW Below_
 - Jack Lawless, 51 [Live Sketch](https://lawlessofcourse.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/lawlessofcourse/120-work/tree/master/hw-8)
 - Daniel Cook, 51 [Live Sketch](https://danandcook.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/danandcook/120-work/tree/master/hw-8)
 - Manuela Cardenas de la Miyar, 50 [Live Sketch](https://dmecam.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/DMecam/120-work/tree/master/hw-8)
-- Thomas Clark, 50 [live Sketch](https://github.com/tclark1178/120-work/blob/master/HW-8/sketch.js) - [HW-8 readme](https://github.com/tclark1178/120-work/tree/master/HW-8) 
+- Thomas Clark, 50 [live Sketch](https://tclark1178.github.io/120-work/HW-8/) - [HW-8 readme](https://github.com/tclark1178/120-work/tree/master/HW-8) 
 
 #### Late Submissions
 
