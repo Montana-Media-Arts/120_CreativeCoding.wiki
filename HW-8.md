@@ -53,3 +53,6 @@ _Please Submit Your HW Below_
 - Lauren Godwin, 50 [live Sketch](https://laurengodwin.github.io/120-work/hw-8/) - [HW-8 readme](https://github.com/laurengodwin/120-work/tree/master/hw-8) 
 
 - Thomas Clark, 50 [live Sketch](https://tclark1178.github.io/120-work/HW-8/) - [HW-8 readme](https://github.com/tclark1178/120-work/tree/master/HW-8) 
+
+
+- Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/levigoddard/120-work/blob/master/hw-8/readme.md)
