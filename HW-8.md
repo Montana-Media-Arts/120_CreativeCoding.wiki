@@ -57,6 +57,6 @@ _Please Submit Your HW Below_
 
 - Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/levigoddard/120-work/blob/master/hw-8/readme.md)
 
-- Rachel Holton, 51 [Sketch](https://rachel-holton-burnett.github.io/120-work/hw-8/) - [hw-8 readme] (https://github.com/rachel-holton-burnett/120-work/blob/master/hw-8/readme.md) 
+- Rachel Holton, 51 [Sketch](https://rachel-holton-burnett.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/rachel-holton-burnett/120-work/blob/master/hw-8/readme.md) 
 
 
