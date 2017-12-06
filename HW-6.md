@@ -128,4 +128,5 @@ Thomas Clark, 50 - [Algorithmic Sketch](https://tclark1178.github.io/120-work/Hw
 - Lauren Godwin, 50 [Live Algorithmic Sketch](https://laurengodwin.github.io/120-work/hw-6/) - [Readme](https://github.com/laurengodwin/120-work/tree/master/hw-6)
 - Thomas Clark, 50 - [Algorithmic Sketch](https://tclark1178.github.io/120-work/Hw-6/) - [Readme](https://github.com/tclark1178/120-work/tree/master/Hw-6) 
 - Rachel Bietry, 51 - [HW-6 readme](https://github.com/rbietry/120-work/tree/master/hw-6/) - [Algorithmic Sketch](https://rbietry.github.io/120-work/hw-6/)
+- Cory Paringer, 51 - [Algorithmic Sketch](https://corypari.github.io/120-work/hw-6/) - [Readme](https://github.com/corypari/120-work/tree/master/hw-6/)
 
