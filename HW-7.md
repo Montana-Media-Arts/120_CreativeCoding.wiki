@@ -94,3 +94,5 @@ Thomas Clark, 50 [live sketch](https://tclark1178.github.io/120-work/HW-7/) - [G
 - Rachel Bietry, 51 - [hw-7 readme](https://github.com/rbietry/120-work/tree/master/hw-7) - [Live Sketch](https://rbietry.github.io/120-work/hw-7/)
 
 - Cory Paringer, 51 - [hw-7 readme](https://github.com/corypari/120-work/tree/master/hw-7) - [Live Sketch](https://corypari.github.io/120-work/hw-7/)
+
+-Shelby Swanson, 50 - [hw-7 readme](https://github.com/shelbsjean/120-works/tree/master/hw-7) - [Live Sketch](https://shelbsjean.github.io/120-works/hw-7/)
