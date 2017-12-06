@@ -60,4 +60,4 @@ _Please Submit Your HW Below_
 
 - Rachel Holton, 51 [Sketch](https://rachel-holton-burnett.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/rachel-holton-burnett/120-work/blob/master/hw-8/readme.md) 
 
-
+- Rachel Bietry, 51 [Live Sketch](https://rbietry.github.io/120-work/hw-8/) - [hw-8 readme](https://github.com/rbietry/120-work/blob/master/hw-8/readme.md)
