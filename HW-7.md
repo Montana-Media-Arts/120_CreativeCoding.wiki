@@ -90,3 +90,5 @@ Thomas Clark, 50 [live sketch](https://tclark1178.github.io/120-work/HW-7/) - [G
 - Levi Goddard, 50 - [Live Animation](https://levigoddard.github.io/120-work/HW-7/) - [HW-7 readme](https://github.com/levigoddard/120-work/blob/master/HW-7/readme.md)
 
 - Thomas Clark, 50 [live sketch](https://tclark1178.github.io/120-work/HW-7/) - [Git Directory](https://github.com/tclark1178/120-work/tree/master/HW-7)
+
+- Rachel Bietry, 51 - [hw-7 readme](https://github.com/rbietry/120-work/tree/master/hw-7) - [Live Sketch](https://rbietry.github.io/120-work/hw-7/)
